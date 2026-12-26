@@ -1,6 +1,7 @@
 -- Create the database
 DROP DATABASE IF EXISTS college_data;
 CREATE DATABASE college_data;
+USE college_data;
 DROP TABLE IF EXISTS students;
 
 CREATE TABLE students (
@@ -14,6 +15,159 @@ CREATE TABLE students (
   startup_type ENUM('IT', 'Hotel', 'Other') DEFAULT NULL,
   graduation_year YEAR
 );
+
+-- Sample data (made up)
+INSERT INTO students (name, branch, joining_year, is_placed, ms_plan, startup_plan, startup_type, graduation_year) VALUES
+('Student 001', 'CSE', 2021, FALSE, FALSE, TRUE, 'Other', 2025),
+('Student 002', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 003', 'CSE', 2020, FALSE, TRUE, FALSE, NULL, 2024),
+('Student 004', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 005', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 006', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 007', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 008', 'CSE', 2020, FALSE, FALSE, TRUE, 'Other', 2024),
+('Student 009', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 010', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 011', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 012', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 013', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 014', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 015', 'CSE', 2022, FALSE, TRUE, FALSE, NULL, 2026),
+('Student 016', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 017', 'CSE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 018', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 019', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 020', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 021', 'CSE', 2020, FALSE, FALSE, TRUE, 'Other', 2024),
+('Student 022', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 023', 'CSE', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 024', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 025', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 026', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 027', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 028', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 029', 'CSE', 2022, FALSE, FALSE, TRUE, 'Other', 2026),
+('Student 030', 'CSE', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 031', 'CSE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 032', 'CSE', 2020, FALSE, TRUE, FALSE, NULL, 2024),
+('Student 033', 'CSE', 2022, FALSE, FALSE, TRUE, 'Hotel', 2026),
+('Student 034', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 035', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 036', 'CSE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 037', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 038', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 039', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 040', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 041', 'CSE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 042', 'CSE', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 043', 'CSE', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 044', 'CSE', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 045', 'CSE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 046', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 047', 'ECE', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 048', 'ECE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 049', 'ECE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 050', 'ECE', 2022, FALSE, FALSE, FALSE, NULL, 2026),
+('Student 051', 'ECE', 2022, FALSE, FALSE, FALSE, NULL, 2026),
+('Student 052', 'ECE', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 053', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 054', 'ECE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 055', 'ECE', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 056', 'ECE', 2020, FALSE, FALSE, TRUE, 'Other', 2024),
+('Student 057', 'ECE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 058', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 059', 'ECE', 2020, FALSE, FALSE, TRUE, 'IT', 2024),
+('Student 060', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 061', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 062', 'ECE', 2021, FALSE, FALSE, TRUE, 'Hotel', 2025),
+('Student 063', 'ECE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 064', 'ECE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 065', 'ECE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 066', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 067', 'ECE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 068', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 069', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 070', 'ECE', 2020, FALSE, TRUE, FALSE, NULL, 2024),
+('Student 071', 'ECE', 2022, FALSE, FALSE, TRUE, 'Hotel', 2026),
+('Student 072', 'ECE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 073', 'ECE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 074', 'ECE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 075', 'ECE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 076', 'ECE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 077', 'ECE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 078', 'ECE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 079', 'ECE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 080', 'ECE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 081', 'IT', 2022, FALSE, FALSE, FALSE, NULL, 2026),
+('Student 082', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 083', 'IT', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 084', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 085', 'IT', 2022, FALSE, FALSE, FALSE, NULL, 2026),
+('Student 086', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 087', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 088', 'IT', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 089', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 090', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 091', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 092', 'IT', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 093', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 094', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 095', 'IT', 2022, FALSE, FALSE, TRUE, 'Other', 2026),
+('Student 096', 'IT', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 097', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 098', 'IT', 2022, FALSE, FALSE, FALSE, NULL, 2026),
+('Student 099', 'IT', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 100', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 101', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 102', 'IT', 2020, FALSE, TRUE, FALSE, NULL, 2024),
+('Student 103', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 104', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 105', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 106', 'IT', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 107', 'IT', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 108', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 109', 'IT', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 110', 'IT', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 111', 'ME', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 112', 'ME', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 113', 'ME', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 114', 'ME', 2021, FALSE, TRUE, FALSE, NULL, 2025),
+('Student 115', 'ME', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 116', 'ME', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 117', 'ME', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 118', 'ME', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 119', 'ME', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 120', 'ME', 2022, FALSE, FALSE, TRUE, 'Hotel', 2026),
+('Student 121', 'ME', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 122', 'ME', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 123', 'ME', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 124', 'ME', 2021, FALSE, FALSE, TRUE, 'Hotel', 2025),
+('Student 125', 'ME', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 126', 'ME', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 127', 'ME', 2020, FALSE, FALSE, TRUE, 'Hotel', 2024),
+('Student 128', 'ME', 2020, FALSE, TRUE, FALSE, NULL, 2024),
+('Student 129', 'ME', 2022, FALSE, FALSE, TRUE, 'IT', 2026),
+('Student 130', 'ME', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 131', 'ME', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 132', 'ME', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 133', 'CE', 2022, FALSE, TRUE, FALSE, NULL, 2026),
+('Student 134', 'CE', 2021, FALSE, FALSE, FALSE, NULL, 2025),
+('Student 135', 'CE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 136', 'CE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 137', 'CE', 2021, FALSE, FALSE, TRUE, 'Hotel', 2025),
+('Student 138', 'CE', 2022, FALSE, FALSE, TRUE, 'IT', 2026),
+('Student 139', 'CE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 140', 'CE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 141', 'CE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 142', 'CE', 2020, FALSE, FALSE, FALSE, NULL, 2024),
+('Student 143', 'CE', 2021, TRUE, FALSE, FALSE, NULL, 2025),
+('Student 144', 'CE', 2022, FALSE, FALSE, FALSE, NULL, 2026),
+('Student 145', 'CE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 146', 'CE', 2022, TRUE, FALSE, FALSE, NULL, 2026),
+('Student 147', 'CE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 148', 'CE', 2020, FALSE, FALSE, TRUE, 'IT', 2024),
+('Student 149', 'CE', 2020, TRUE, FALSE, FALSE, NULL, 2024),
+('Student 150', 'CE', 2020, TRUE, FALSE, FALSE, NULL, 2024);
 
 select * from students;
 select count(*) from students;
@@ -55,7 +209,7 @@ SELECT name, graduation_year,
 FROM students;
 
 -- 5. Subqueries & CTEs --
--- Students from branches with more than 50 students
+-- Students from branches with more than 20 students
 SELECT * FROM students
 WHERE branch IN (
   SELECT branch FROM students
@@ -122,7 +276,7 @@ GROUP BY branch;
 
 -- JOINS --
 -- Step 1: Create branches table --
-Drop table branches;
+DROP TABLE IF EXISTS branches;
 CREATE TABLE branches (
   branch_code VARCHAR(50) PRIMARY KEY,
   branch_name VARCHAR(100),
@@ -131,11 +285,11 @@ CREATE TABLE branches (
 
 -- Step 2: Insert sample data --
 INSERT INTO branches (branch_code, branch_name, hod_name) VALUES
-('CSE', 'Computer Science', 'Dr. Sharma'),
-('ECE', 'Electronics', 'Dr. Reddy'),
-('ME', 'Mechanical', 'Dr. Kumar'),
-('CE', 'CIVIL', 'Dr.Sunil Perisetti'),
-('IT', 'Information Technology', 'Dr.Murari');
+('CSE', 'Computer Science', 'HOD CSE'),
+('ECE', 'Electronics', 'HOD ECE'),
+('ME', 'Mechanical', 'HOD ME'),
+('CE', 'CIVIL', 'HOD CE'),
+('IT', 'Information Technology', 'HOD IT');
 
 select * from branches;
 
